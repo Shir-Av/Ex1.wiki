@@ -13,4 +13,6 @@ This project contains 4 main classes: Monom, Polynom, ComplexFunctions and Funct
 
 [**Function_GUI**](https://github.com/Shir-Av/Ex1/wiki/Function_GUI-Class)
 
+[**jsonparam**](https://github.com/Shir-Av/Ex1/wiki/jsonparam.class)
+
 
