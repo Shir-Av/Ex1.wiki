@@ -5,7 +5,8 @@ with the use of the GUI_Function Class the user is able to display a drawing of 
 This project contains 4 main classes: Monom, Polynom, ComplexFunctions and Function_GUI, as each one can perform a variety of methods.
 
 [**Monom Class**](https://github.com/Shir-Av/Ex1/wiki/Monom)
-**Polynom**
+
+[**Polynom Class**](https://github.com/Shir-Av/Ex1/wiki/Polynom-Class)
 
 **ComplexFunctions**
 
