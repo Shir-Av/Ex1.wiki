@@ -9,7 +9,8 @@ This project contains 4 main classes: Monom, Polynom, ComplexFunctions and Funct
 
 [**Polynom Class**](https://github.com/Shir-Av/Ex1/wiki/Polynom-Class)
 
-**ComplexFunctions**
+[**ComplexFunctions**](https://github.com/Shir-Av/Ex1/wiki/ComplexFunction-Class)
+
 
 **Function_GUI**
 
