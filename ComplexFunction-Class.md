@@ -20,6 +20,6 @@ public void comp(function f1): "comp" = returns f(g(x)). creats a new complex fu
 public boolean equals(Object obj): Returns true if and only if this.f(x) equals to obj.f(x) in a set range.
 public String toString(): Print the function as: "op(func1,func2)".
 public double f(double x): returns the f(x) value of this complex function.
-public function initFromString(String s): return a new ComplexFunction by using initFromString recursively.
+public function initFromString(String s): return a new ComplexFunction by using initFromString recursively and using the "middle" and "basicFormat" methods.
 public int middle(String s): split the string in a format of "string(operation)(string(f1), string(f2))" by checking the parenthsis and commas.
 public boolean basicFormat(String s): checks the format of the givan string. returns true if the open Parenthesis equals the close Parenthesis and if comma is smaller than the Parenthesis. else returns false.
