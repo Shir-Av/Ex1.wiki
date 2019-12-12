@@ -8,7 +8,7 @@ This project contains 4 main classes: Monom, Polynom, ComplexFunctions and Funct
 
 **Polynom**
 
-**ComplexFunctions **
+**ComplexFunctions**
 
 **Function_GUI**
 
