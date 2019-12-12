@@ -1,3 +1,5 @@
+![pic](C:\Users\User\Desktop\pic1)
+
 **About:**
 
 This project enabls the user to build 3 types of functions: Monom, Polynom and Complex function and preform mathematical operations.
