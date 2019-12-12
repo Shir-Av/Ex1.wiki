@@ -1,4 +1,3 @@
-![pic](C:\Users\User\Desktop\pic1)
 
 **About:**
 
